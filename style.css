@@ -144,7 +144,7 @@ header {
   padding: 0.5rem 1rem;
   border-radius: 25px;
 }
-
+ 
 /* EXPERIENCE SECTION */
 .timeline {
   display: flex;
@@ -222,3 +222,34 @@ footer {
     flex: 1;
   }
 }
+
+i {
+  font-size: 30px;
+  margin: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+i:hover {
+  color: #fffc00; /* Snapchat yellow */
+}
+
+.social-links {
+  text-align: center;
+  background: #000;
+  padding: 20px;
+}
+
+.social-links i {
+  font-size: 30px;
+  margin: 10px;
+  color: white;
+  transition: 0.3s;
+}
+
+.social-links i:hover {
+  color: #fffc00; /* Snapchat yellow on hover */
+}
+
+
